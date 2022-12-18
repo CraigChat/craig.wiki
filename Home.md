@@ -5,3 +5,5 @@ The user geebips created an installation guide for Craig. Please note that runni
 [Craig.chat/Home](https://craig.chat/home/)
 
 Otherwise, use the links on the right to follow the guide.
+
+# This guide is out of date, and should only be used for rough reference on using the v1 branch of this repo!
